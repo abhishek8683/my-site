@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Exits Ltd — Logo Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      background: #EDEAE5;
+      min-height: 100vh;
+      padding: 56px 24px 80px;
+      color: #1A2B4A;
+    }
+
+    /* ── Page header ── */
+    .page-header {
+      max-width: 860px;
+      margin: 0 auto 52px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(26,43,74,0.12);
+    }
+    .page-header .eyebrow {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #C5952A;
+      margin-bottom: 10px;
+    }
+    .page-header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1A2B4A;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    .page-header p {
+      font-size: 14px;
+      color: #6B7A96;
+      line-height: 1.6;
+    }
+
+    /* ── Grid ── */
+    .logo-grid {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 52px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .section-header h2 {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #9AA4B8;
+    }
+    .section-header .desc {
+      font-size: 12px;
+      color: #9AA4B8;
+    }
+
+    .comparison-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    /* ── Cards ── */
+    .card {
+      border-radius: 16px;
+      padding: 60px 40px 44px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+    .card.light {
+      background: #FFFFFF;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 4px 16px rgba(0,0,0,0.06);
+    }
+    .card.dark {
+      background: #1A2B4A;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.15), 0 4px 20px rgba(0,0,0,0.2);
+    }
+
+    /* Corner labels */
+    .corner-label {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .card.light .corner-label { color: rgba(26,43,74,0.3); }
+    .card.dark  .corner-label { color: rgba(240,237,232,0.3); }
+
+    /* ── Dark-mode overrides for inline SVGs ──
+       .wm and .t1 are CSS classes inside the inlined SVGs.
+       Overriding fill here takes effect because inline SVGs
+       share the HTML document's CSS cascade.
+    ── */
+    .card.dark .wm { fill: #F0EDE8 !important; }
+    .card.dark .t1 { fill: #F0EDE8 !important; }
+
+    /* Responsive SVG sizing */
+    .card svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Caption */
+    .caption {
+      font-size: 11px;
+      line-height: 1.65;
+      text-align: center;
+      max-width: 300px;
+    }
+    .card.light .caption { color: rgba(26,43,74,0.45); }
+    .card.dark  .caption { color: rgba(240,237,232,0.4); }
+
+    /* ── Color swatch strip ── */
+    .palette {
+      max-width: 860px;
+      margin: 52px auto 0;
+      padding-top: 28px;
+      border-top: 1px solid rgba(26,43,74,0.12);
+    }
+    .palette h3 {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #9AA4B8;
+      margin-bottom: 16px;
+    }
+    .swatches { display: flex; gap: 12px; }
+    .swatch {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      color: #6B7A96;
+    }
+    .swatch-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.08);
+    }
+
+    @media (max-width: 600px) {
+      .comparison-row { grid-template-columns: 1fr; }
+      .card { padding: 44px 28px 36px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-header">
+    <div class="eyebrow">Brand Identity</div>
+    <h1>Smart Exits Ltd — Logo Options</h1>
+    <p>Two mark directions shown on light and dark backgrounds. Palette: deep navy <strong>#1A2B4A</strong> + warm gold <strong>#C5952A</strong>.</p>
+  </div>
+
+  <div class="logo-grid">
+
+    <!-- ══════════════════════════════════════
+         OPTION 1 — Mark + Wordmark
+    ══════════════════════════════════════ -->
+    <div>
+      <div class="section-header">
+        <h2>Option 1</h2>
+        <span class="desc">Mark + Wordmark — icon-led, works as favicon system</span>
+      </div>
+      <div class="comparison-row">
+
+        <!-- Light background -->
+        <div class="card light">
+          <span class="corner-label">Light bg</span>
+
+          <!-- ── LOGO V1 INLINED ── -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 70" width="260" height="70" role="img" aria-label="Smart Exits Ltd">
+            <style>
+              .wm { fill: #1A2B4A; font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif; }
+              .ac { fill: #C5952A; font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif; }
+            </style>
+            <path d="M 44 12 L 10 12 L 10 58 L 54 58 L 54 41"
+                  fill="none" stroke="#C5952A" stroke-width="3.5"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="46" y1="40" x2="67" y2="14"
+                  stroke="#C5952A" stroke-width="3.5" stroke-linecap="round"/>
+            <polyline points="55,14 67,14 67,26"
+                      fill="none" stroke="#C5952A" stroke-width="3.5"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="80" y1="14" x2="80" y2="58"
+                  stroke="#C5952A" stroke-width="0.75" opacity="0.45"/>
+            <text class="wm" x="92" y="37" font-size="17" font-weight="700" letter-spacing="3.5">SMART EXITS</text>
+            <text class="ac" x="93" y="56" font-size="9" font-weight="400" letter-spacing="7">LTD</text>
+          </svg>
+          <!-- ── END LOGO V1 ── -->
+
+          <p class="caption">Geometric exit mark — a square with an arrow breaking free through the open corner. Gold icon stays consistent across all backgrounds.</p>
+        </div>
+
+        <!-- Dark background -->
+        <div class="card dark">
+          <span class="corner-label">Dark bg</span>
+
+          <!-- ── LOGO V1 INLINED (dark card overrides .wm via CSS cascade) ── -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 70" width="260" height="70" role="img" aria-label="Smart Exits Ltd">
+            <style>
+              .wm { fill: #1A2B4A; font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif; }
+              .ac { fill: #C5952A; font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif; }
+            </style>
+            <path d="M 44 12 L 10 12 L 10 58 L 54 58 L 54 41"
+                  fill="none" stroke="#C5952A" stroke-width="3.5"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="46" y1="40" x2="67" y2="14"
+                  stroke="#C5952A" stroke-width="3.5" stroke-linecap="round"/>
+            <polyline points="55,14 67,14 67,26"
+                      fill="none" stroke="#C5952A" stroke-width="3.5"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="80" y1="14" x2="80" y2="58"
+                  stroke="#C5952A" stroke-width="0.75" opacity="0.45"/>
+            <text class="wm" x="92" y="37" font-size="17" font-weight="700" letter-spacing="3.5">SMART EXITS</text>
+            <text class="ac" x="93" y="56" font-size="9" font-weight="400" letter-spacing="7">LTD</text>
+          </svg>
+          <!-- ── END LOGO V1 ── -->
+
+          <p class="caption">Text inverts to off-white automatically via CSS cascade. Gold mark and LTD stay gold — consistent across all surface colours.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         OPTION 2 — Typographic
+    ══════════════════════════════════════ -->
+    <div>
+      <div class="section-header">
+        <h2>Option 2</h2>
+        <span class="desc">Typographic — stacked weight contrast, no icon required</span>
+      </div>
+      <div class="comparison-row">
+
+        <!-- Light background -->
+        <div class="card light">
+          <span class="corner-label">Light bg</span>
+
+          <!-- ── LOGO V2 INLINED ── -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 102" width="170" height="102" role="img" aria-label="Smart Exits Ltd">
+            <style>
+              .t1 { fill: #1A2B4A; font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif; }
+              .t2 { fill: #C5952A; font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif; }
+            </style>
+            <text class="t1" x="12" y="26" font-size="12" font-weight="300" letter-spacing="24">SMART</text>
+            <line x1="10" y1="33" x2="150" y2="33" stroke="#C5952A" stroke-width="0.85"/>
+            <text class="t1" x="10" y="86" font-size="50" font-weight="900" letter-spacing="2">E<tspan fill="#C5952A">X</tspan>ITS</text>
+            <text class="t2" x="150" y="98" font-size="8.5" font-weight="400" letter-spacing="4" text-anchor="end">LTD</text>
+          </svg>
+          <!-- ── END LOGO V2 ── -->
+
+          <p class="caption">Weight contrast between "SMART" (hairline) and "EXITS" (black) creates strong hierarchy. The gold X adds a distinctive focal point.</p>
+        </div>
+
+        <!-- Dark background -->
+        <div class="card dark">
+          <span class="corner-label">Dark bg</span>
+
+          <!-- ── LOGO V2 INLINED (dark card overrides .t1 via CSS cascade) ── -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 102" width="170" height="102" role="img" aria-label="Smart Exits Ltd">
+            <style>
+              .t1 { fill: #1A2B4A; font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif; }
+              .t2 { fill: #C5952A; font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif; }
+            </style>
+            <text class="t1" x="12" y="26" font-size="12" font-weight="300" letter-spacing="24">SMART</text>
+            <line x1="10" y1="33" x2="150" y2="33" stroke="#C5952A" stroke-width="0.85"/>
+            <text class="t1" x="10" y="86" font-size="50" font-weight="900" letter-spacing="2">E<tspan fill="#C5952A">X</tspan>ITS</text>
+            <text class="t2" x="150" y="98" font-size="8.5" font-weight="400" letter-spacing="4" text-anchor="end">LTD</text>
+          </svg>
+          <!-- ── END LOGO V2 ── -->
+
+          <p class="caption">On dark surfaces the X pops even harder against the off-white text. The gold rule and LTD stay consistent with the light version.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- /logo-grid -->
+
+  <!-- ── Colour palette reference ── -->
+  <div class="palette">
+    <h3>Brand Palette</h3>
+    <div class="swatches">
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#1A2B4A;"></div>
+        <span>Deep Navy<br><strong>#1A2B4A</strong></span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#C5952A;"></div>
+        <span>Warm Gold<br><strong>#C5952A</strong></span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#F0EDE8;"></div>
+        <span>Off-White<br><strong>#F0EDE8</strong></span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#EDEAE5;border-color:rgba(0,0,0,0.15);"></div>
+        <span>Page Warm Grey<br><strong>#EDEAE5</strong></span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

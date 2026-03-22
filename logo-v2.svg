@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 102" width="170" height="102" role="img" aria-label="Smart Exits Ltd">
+  <defs>
+    <style><![CDATA[
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;900&display=swap');
+      .t1 {
+        fill: #1A2B4A;
+        font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif;
+      }
+      .t2 {
+        fill: #C5952A;
+        font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif;
+      }
+      @media (prefers-color-scheme: dark) {
+        .t1 { fill: #F0EDE8; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- ── "SMART" — featherlight, wide tracked ── -->
+  <text class="t1" x="12" y="26"
+        font-size="12" font-weight="300" letter-spacing="24">SMART</text>
+
+  <!-- ── Gold rule ── -->
+  <line x1="10" y1="33" x2="150" y2="33"
+        stroke="#C5952A" stroke-width="0.85"/>
+
+  <!-- ── "EXITS" — heavyweight, X highlighted in gold via tspan ── -->
+  <!--
+    E and ITS inherit fill from .t1 (navy / white in dark mode).
+    The tspan X has an explicit fill="#C5952A" (presentation attribute)
+    which stays gold on both light and dark backgrounds.
+  -->
+  <text class="t1" x="10" y="86"
+        font-size="50" font-weight="900" letter-spacing="2">E<tspan fill="#C5952A">X</tspan>ITS</text>
+
+  <!-- ── "LTD" — small, gold, right-aligned to rule ── -->
+  <text class="t2" x="150" y="98"
+        font-size="8.5" font-weight="400" letter-spacing="4"
+        text-anchor="end">LTD</text>
+
+</svg>

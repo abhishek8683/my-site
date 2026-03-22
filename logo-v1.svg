@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 70" width="260" height="70" role="img" aria-label="Smart Exits Ltd">
+  <defs>
+    <style><![CDATA[
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+      .wm {
+        fill: #1A2B4A;
+        font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif;
+      }
+      .ac {
+        fill: #C5952A;
+        font-family: 'Inter', 'Arial', 'Helvetica Neue', sans-serif;
+      }
+      @media (prefers-color-scheme: dark) {
+        .wm { fill: #F0EDE8; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- ── Icon: 3-sided box with arrow exiting through open top-right corner ── -->
+
+  <!-- Box: top-left → left side → bottom → right side (partial, stops mid-height) -->
+  <path d="M 44 12 L 10 12 L 10 58 L 54 58 L 54 41"
+        fill="none" stroke="#C5952A" stroke-width="3.5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Arrow shaft: from gap area, exits northeast -->
+  <line x1="46" y1="40" x2="67" y2="14"
+        stroke="#C5952A" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Arrowhead: right-angle pointing NE (two lines at the tip) -->
+  <polyline points="55,14 67,14 67,26"
+            fill="none" stroke="#C5952A" stroke-width="3.5"
+            stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Thin vertical divider between icon and wordmark -->
+  <line x1="80" y1="14" x2="80" y2="58"
+        stroke="#C5952A" stroke-width="0.75" opacity="0.45"/>
+
+  <!-- ── Wordmark ── -->
+  <text class="wm" x="92" y="37"
+        font-size="17" font-weight="700" letter-spacing="3.5">SMART EXITS</text>
+  <text class="ac" x="93" y="56"
+        font-size="9" font-weight="400" letter-spacing="7">LTD</text>
+
+</svg>
